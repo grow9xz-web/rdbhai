@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1666530261638186');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1666530261638186&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANDIT BROTHERS</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background:
+                radial-gradient(circle at 20% 10%, rgba(34, 197, 94, 0.14), transparent 28%),
+                radial-gradient(circle at 85% 80%, rgba(14, 165, 233, 0.12), transparent 30%),
+                linear-gradient(145deg, #111827 0%, #080d12 55%, #05070a 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #ffffff;
+        }
+
+        /* Card Container */
+        .card {
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at top right, rgba(56, 189, 248, 0.12), transparent 32%),
+                linear-gradient(145deg, rgba(35, 47, 61, 0.96), rgba(12, 18, 26, 0.96));
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 24px;
+            padding: 32px 22px 28px;
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+            box-shadow:
+                0 24px 55px rgba(0, 0, 0, 0.48),
+                0 0 0 1px rgba(34, 197, 94, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(18px);
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: -90px;
+            left: -70px;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(34, 197, 94, 0.16), transparent 68%);
+            pointer-events: none;
+        }
+
+        /* Title */
+        .main-title {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #ffffff 15%, #67e8f9 55%, #a7f3d0 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+        }
+
+        /* Yellow Highlight Banner */
+        .yellow-banner {
+            background: linear-gradient(135deg, #ffe600 0%, #ffc400 100%);
+            color: #000000;
+            font-weight: 700;
+            font-size: 13px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            display: block;
+            line-height: 1.3;
+            box-shadow: 0 8px 20px rgba(255, 196, 0, 0.16);
+        }
+
+        /* Countdown Text */
+        .timer-text {
+            color: #94a3b8;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .timer-text span {
+            color: #22c55e;
+            font-weight: 700;
+        }
+
+        /* Main Red/Orange Button Frame */
+        .btn-container {
+            background: linear-gradient(135deg, #ff4b1f 0%, #9d2cff 48%, #1b8cff 100%);
+            border: 2px solid rgba(255, 255, 255, 0.92);
+            border-radius: 18px;
+            padding: 18px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            cursor: pointer;
+            box-shadow:
+                0 14px 28px rgba(0, 0, 0, 0.38),
+                0 0 24px rgba(70, 133, 255, 0.28),
+                inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            text-decoration: none;
+            margin-bottom: 25px;
+            transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+        }
+
+        .btn-container:hover {
+            transform: translateY(-2px);
+            filter: saturate(1.12) brightness(1.06);
+            box-shadow:
+                0 18px 32px rgba(0, 0, 0, 0.42),
+                0 0 32px rgba(70, 133, 255, 0.38),
+                inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
+
+        /* Moving Text Effect (Andar-Bahar Zoom Motion) */
+        .moving-text {
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1.2;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            animation: moveInOut 1.2s ease-in-out infinite alternate;
+        }
+
+        /* Keyframes for Moving Text Effect */
+        @keyframes moveInOut {
+            0% {
+                transform: scale(0.92);
+            }
+            100% {
+                transform: scale(1.08);
+            }
+        }
+
+        /* Telegram Icon Circle */
+        .tg-icon {
+            background-color: #ffffff;
+            color: #287cff;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+
+        /* Divider Line */
+        .divider {
+            border-top: 1px dashed rgba(255, 255, 255, 0.15);
+            margin-bottom: 20px;
+        }
+
+        /* Disclaimer Text */
+        .disclaimer {
+            font-size: 10px;
+            color: #64748b;
+            line-height: 1.5;
+                    margin-bottom: 20px;
+        }
+
+        /* Footer Ads By */
+        .ads-by {
+            font-size: 13px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .ads-by span {
+            color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Main Title -->
+        <h1 class="main-title">PANDIT BROTHERS</h1>
+
+        <!-- Yellow Highlight Tagline -->
+        <div class="yellow-banner">
+            Accurate analysis • Match Update • Right Pred!ction
+        </div>
+
+        <!-- Timer -->
+        <div class="timer-text">
+            FREE JOINING ENDS IN <span id="countdown">11s</span>
+        </div>
+
+        <!-- Animated Moving Button with One-Click Subscribe -->
+        <a href="https://t.me/+6vEUHpePg7owNmVl" class="btn-container" target="_blank" rel="noopener noreferrer" onclick="triggerOneClickSubscribe(event)">
+            <div class="moving-text">
+                JOIN TELEGRAM FOR NEW<br>UPDATE
+            </div>
+            <div class="tg-icon">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+        </a>
+
+        <!-- Dotted Line Divider -->
+        <div class="divider"></div>
+
+        <!-- Disclaimer -->
+        <p class="disclaimer">
+            Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.
+        </p>
+
+        <!-- Footer -->
+       <div class="ad-note"></div>
+    <a href="https://t.me/+Ql5drXFSsBIxOTdl" target="_blank" rel="noopener noreferrer">
+      <div class="ad-note">THIS AD BY GLOBAL ADS</div>
+    </a>
+
+    <script>
+        // Dynamic Countdown Timer
+        let timeLeft = 11;
+        const countdownEl = document.getElementById('countdown');
+
+        const timer = setInterval(() => {
+            timeLeft--;
+            if (timeLeft <= 0) {
+                timeLeft = 11; // Reset back to 11s loop
+            }
+            countdownEl.innerText = timeLeft + 's';
+        }, 1000);
+
+        // One-Click Subscribe Event Handler
+        function triggerOneClickSubscribe() {
+            // 1. Meta Pixel Event Fire (Track Subscribe & Lead)
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Subscribe');
+                
+            }
+
+            // 2. Apne Telegram Link Par Immediate Redirect (Replace with your link)
+            window.location.href = "https://t.me/+6vEUHpePg7owNmVl";
+        }
+    </script>
+
+</body>
+</html>
